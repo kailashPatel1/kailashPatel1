@@ -10,7 +10,7 @@
 ## 🚀 About Me
 | | |
 |---|---|
-| 🎓 | B.Tech Graduate in Computer Science & Engineering (AI & ML). |
+| 🎓 | B.Tech Graduate in Computer Science & Engineering (AI & ML) |
 | 💼 | 1 Year of Professional AI/ML Experience. |
 | 🤖 | Currently working as a Generative AI Engineer. |
 | 🐍 | Focused on Python Development and Backend Engineering. |
