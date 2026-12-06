@@ -19,7 +19,6 @@
 | 🎯 | Passionate about building practical AI-powered applications. |
 
 ---
-
 ## 💼 Professional Experience
 
 ### 🤖 Generative AI Engineer
@@ -52,7 +51,6 @@
 </p>
 
 ### 🤖 AI / Machine Learning
-
 <p>
 <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/></a>
 <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/></a>
@@ -60,7 +58,6 @@
 </p>
 
 **Concepts:** Machine Learning • Deep Learning • NLP • Computer Vision
-
 ### ⚙️ Backend & Database
 <p>
 <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/></a>
@@ -81,7 +78,6 @@
 </p>
 
 ### 🧰 Tools & Development
-
 <p>
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
 <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -91,7 +87,6 @@
 </p>
 
 ### 📚 Currently Learning
-
 <p>
 <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/></a>
 <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge"/></a>
@@ -101,7 +96,6 @@
 
 ---
 ## 🚀 Featured Projects
-
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -111,7 +105,6 @@
 Retail Analytics & Machine Learning Dashboard.
 
 **Technologies:**
-
 Python • Flask • PostgreSQL • Pandas • Scikit-learn • Matplotlib
 
 </td>
@@ -124,7 +117,6 @@ AI-Powered Conversational Chatbot.
 **Technologies:**
 
 Python • Flask • LLM APIs • SQLite
-
 </td>
 </tr>
 <tr>
@@ -137,7 +129,6 @@ Document-Based Intelligent Question Answering System.
 **Technologies:**
 
 Python • RAG • LLMs
-
 </td>
 <td width="50%" valign="top">
 
