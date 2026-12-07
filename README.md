@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Python+%7C+Machine+Learning+%7C+Generative+AI;Turning+Ideas+Into+Real+World+Projects"/>
 
 </div>
-
 ---
 ## 🚀 About Me
 | | |
@@ -38,7 +37,6 @@
 - Developed and integrated machine learning models.
 - Worked with data processing and analysis.
 - Built practical applications using Python and related technologies.
-
 ---
 
 ## 🛠️ Skills & Technologies
@@ -49,7 +47,6 @@
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></a>
 <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></a>
 </p>
-
 ### 🤖 AI / Machine Learning
 <p>
 <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/></a>
@@ -64,7 +61,6 @@
 <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/></a>
 <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
 </p>
-
 ### 📊 Data Science
 <p>
 <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></a>
@@ -93,7 +89,6 @@
 <a href="https://www.langchain.com/langsmith"><img src="https://img.shields.io/badge/LangSmith-6C5CE7?style=for-the-badge"/></a>
 <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge"/></a>
 </p>
-
 ---
 ## 🚀 Featured Projects
 <table>
