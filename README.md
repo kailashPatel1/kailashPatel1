@@ -95,7 +95,7 @@
 <a href="https://www.langchain.com/langsmith"><img src="https://img.shields.io/badge/LangSmith-6C5CE7?style=for-the-badge"/></a>
 <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge"/></a>
 </p>
----
+
 ## 🚀 Featured Projects
 <table>
 <tr>
