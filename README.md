@@ -108,11 +108,9 @@ Python • Flask • PostgreSQL • Pandas • Scikit-learn • Matplotlib
 <td width="50%" valign="top">
 
 ### 💬 SmartChat AI
-
 AI-Powered Conversational Chatbot.
 
 **Technologies:**
-
 Python • Flask • LLM APIs • SQLite
 </td>
 </tr>
