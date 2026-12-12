@@ -227,3 +227,5 @@ I enjoy turning ideas into working projects more than just learning theory.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=120&section=footer" width="100%"/>
 
 </div>
+
+
