@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Python+%7C+Machine+Learning+%7C+Generative+AI;Turning+Ideas+Into+Real+World+Projects"/>
 
-
 </div>
 
 ### 🚀 About Me
@@ -227,3 +226,5 @@ I enjoy turning ideas into working projects more than just learning theory.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=120&section=footer" width="100%"/>
 
 </div>
+
+
